@@ -54,7 +54,7 @@ final class APICaller {
 }
 
 
-enum Languages: String {
+enum Languages: String, CaseIterable {
     case afrikaans = "af"
     case albanian = "sq"
     case amharic = "am"
